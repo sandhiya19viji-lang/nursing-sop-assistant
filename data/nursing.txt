@@ -1,0 +1,52 @@
+ICU cleaning must be done every 6 hours.
+
+Hand washing steps:
+1. Wet hands with water.
+2. Apply soap.
+3. Rub hands for 20 seconds.
+4. Rinse with water.
+5. Dry with clean towel.
+
+Emergency escalation procedure:
+1. Inform senior nurse immediately.
+2. Contact duty doctor.
+3. Update patient emergency log.
+4. Shift patient if condition becomes critical.
+
+
+Patient records must be updated daily.
+
+PPE kit must be worn before entering ICU.
+
+Biomedical waste should be disposed in yellow bins.
+
+Patients must be monitored every 2 hours.
+
+Nurses should sanitize equipment after use.
+
+Patient admission SOP:
+Verify patient ID before admission.
+
+Bedside monitoring SOP:
+Monitor oxygen level every 2 hours.
+
+Ventilator SOP:
+Check ventilator settings before use.
+
+Blood pressure monitoring SOP:
+Record BP every 4 hours.
+
+Nurse shift handover SOP:
+Update next shift nurse about patient condition.
+
+Isolation ward SOP:
+Wear PPE kit before entering isolation ward.
+
+Medication administration SOP:
+Verify patient name before giving medicine.
+
+Emergency code SOP:
+Activate emergency response team immediately.
+
+Catheter care SOP:
+Maintain sterile conditions during catheter care.
